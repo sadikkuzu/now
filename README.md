@@ -2,17 +2,17 @@
 
 ## [What I'm Doing Now](https://sadikkuzu.com/now/)
 
-_Updated on Oct 17, 2025._
+_Updated on May 2, 2026._
 
 * having a good time with [Mocha]
-* listening to [nimino]'s [Better]
+* listening to [Tame Impala]
 
 ### Location
 Istanbul, Türkiye
 
 #### Currently Reading [*](https://www.goodreads.com/review/list/26946293-sad-k?shelf=currently-reading)
 
-- [Kısa Türkiye Tarihi](https://www.goodreads.com/book/show/16079297-k-sa-t-rkiye-tarihi) by [Sina Akşin](https://www.goodreads.com/author/show/1082041.Sina_Ak_in)
+- [Düz Dünyacılar](https://www.goodreads.com/book/show/171762587-d-z-d-nyac-lar) by [Sezgin Kaymaz](https://www.goodreads.com/author/show/1257076.Sezgin_Kaymaz)
 
 ###### This [page](https://nownownow.com/p/qa72) is inspired by [Derek Siver](https://sivers.org)’s [now page suggestion](https://sivers.org/nowff) and his [Now Now Now movement](https://nownownow.com/about).
 © [sadikkuzu.com](https://sadikkuzu.com)
@@ -24,3 +24,4 @@ Istanbul, Türkiye
 [Derdo]: https://open.spotify.com/album/7pSGtJE2RQjIGwdkgKZpwY
 [nimino]: https://www.youtube.com/channel/UC2Xzr8VVNYUHW6nrl8xIyDA
 [Better]: https://www.youtube.com/watch?v=V0rMY9WgtKE
+[Tame Impala]: https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb?si=XnFMUIP1TVapPx90BXqBAw

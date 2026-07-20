@@ -2,7 +2,7 @@
 
 ## [What I'm Doing Now](https://sadikkuzu.com/now/)
 
-_Updated on May 2, 2026._
+_Updated on Jul 21, 2026._
 
 * having a good time with [Mocha]
 * listening to [Tame Impala]
@@ -12,7 +12,7 @@ Istanbul, Türkiye
 
 #### Currently Reading [*](https://www.goodreads.com/review/list/26946293-sad-k?shelf=currently-reading)
 
-- [Düz Dünyacılar](https://www.goodreads.com/book/show/171762587-d-z-d-nyac-lar) by [Sezgin Kaymaz](https://www.goodreads.com/author/show/1257076.Sezgin_Kaymaz)
+- [Living Beautifully with Uncertainty and Change](https://www.goodreads.com/book/show/13414918-living-beautifully-with-uncertainty-and-change) by [Pema Chödrön](https://www.goodreads.com/author/show/8052.Pema_Ch_dr_n)
 
 ###### This [page](https://nownownow.com/p/qa72) is inspired by [Derek Siver](https://sivers.org)’s [now page suggestion](https://sivers.org/nowff) and his [Now Now Now movement](https://nownownow.com/about).
 © [sadikkuzu.com](https://sadikkuzu.com)

@@ -2,7 +2,7 @@
 
 ## [What I'm Doing Now](https://sadikkuzu.com/now/)
 
-_Updated on Aug 23, 2026._
+_Updated on Dec 10, 2026._
 
 * enjoying time with [Mocha]
 * listening to [strep-A]
@@ -12,7 +12,8 @@ Istanbul, Türkiye
 
 #### Currently Reading [*](https://www.goodreads.com/review/list/26946293-sad-k?shelf=currently-reading)
 
-- [The Midnight Train](https://www.goodreads.com/book/show/242380266-the-midnight-train) by [Matt Haig](https://www.goodreads.com/author/show/76360.Matt_Haig)
+- [Klara ile Güneş](https://www.goodreads.com/book/show/58079030-klara-ile-g-ne) by [Kazuo Ishiguro](https://www.goodreads.com/author/show/4280.Kazuo_Ishiguro)
+- [Veda Ederken](https://www.goodreads.com/book/show/39169047-veda-ederken) by [Juan Carlos Onetti](https://www.goodreads.com/author/show/39279.Juan_Carlos_Onetti)
 
 ###### This [page](https://nownownow.com/p/qa72) is inspired by [Derek Siver](https://sivers.org)’s [now page suggestion](https://sivers.org/nowff) and his [Now Now Now movement](https://nownownow.com/about).
 © [sadikkuzu.com](https://sadikkuzu.com)
